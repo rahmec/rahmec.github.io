@@ -8,11 +8,11 @@
     <language>en-us</language>
     <atom:link href="https://rielme.ch/index.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Resume</title>
-      <link>https://rielme.ch/resume/</link>
+      <title>cv</title>
+      <link>https://rielme.ch/cv/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>https://rielme.ch/resume/</guid>
-      <description>&lt;h2 id=&#34;research&#34;&gt;Research&lt;/h2&gt;&#xA;&lt;p&gt;&lt;strong&gt;2025 - Present&lt;/strong&gt; · Research Fellow @ CyberSecurity Group, UNIVPM&lt;/p&gt;&#xA;&lt;h2 id=&#34;education&#34;&gt;Education&lt;/h2&gt;&#xA;&lt;p&gt;&lt;strong&gt;2019 - 2022&lt;/strong&gt; · B.Sc. Computer and Automation Engineering @ UNIVPM&lt;/p&gt;&#xA;&lt;p&gt;&lt;strong&gt;2022 - 2024&lt;/strong&gt; · M.Sc. Computer and Automation Engineering @ UNIVPM&lt;/p&gt;</description>
+      <guid>https://rielme.ch/cv/</guid>
+      <description></description>
     </item>
   </channel>
 </rss>
